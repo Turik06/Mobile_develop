@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_primary">#1976D2</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="screen_bg">#F7F9FC</color>
+    <color name="header_bg">#FFFFFF</color>
+    <color name="divider">#E0E4EA</color>
+    <color name="item_default_bg">#FFFFFF</color>
+    <color name="item_selected_bg">#BBDEFB</color>
+    <color name="item_default_text">#212121</color>
+    <color name="item_selected_text">#0D47A1</color>
+    <color name="item_index_default_text">#757575</color>
+</resources>

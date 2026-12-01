@@ -1,0 +1,8 @@
+<resources>
+    <style name="Base.Theme.PeopleListK" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorOnPrimary">@color/color_on_primary</item>
+    </style>
+
+    <style name="Theme.PeopleListK" parent="Base.Theme.PeopleListK" />
+</resources>

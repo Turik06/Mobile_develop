@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">PeopleListK</string>
+    <string name="title_people">Список людей</string>
+    <string name="hint_person_name">Имя и фамилия (или пусто)</string>
+    <string name="btn_add_person">Добавить</string>
+    <string name="selected_none">Выбран: не выбран</string>
+    <string name="selected_format">Выбран (#%1$d): %2$s</string>
+    <string name="count_format">Всего: %1$d</string>
+
+    <string-array name="first_names">
+        <item>Александр</item>
+        <item>Дмитрий</item>
+        <item>Иван</item>
+        <item>Сергей</item>
+        <item>Алексей</item>
+        <item>Максим</item>
+        <item>Андрей</item>
+        <item>Кирилл</item>
+        <item>Никита</item>
+        <item>Егор</item>
+        <item>Артём</item>
+        <item>Павел</item>
+        <item>Михаил</item>
+        <item>Роман</item>
+    </string-array>
+
+    <string-array name="last_names">
+        <item>Иванов</item>
+        <item>Смирнов</item>
+        <item>Кузнецов</item>
+        <item>Попов</item>
+        <item>Васильев</item>
+        <item>Петров</item>
+        <item>Соколов</item>
+        <item>Михайлов</item>
+        <item>Новиков</item>
+        <item>Фёдоров</item>
+        <item>Морозов</item>
+        <item>Волков</item>
+        <item>Алексеев</item>
+        <item>Лебедев</item>
+    </string-array>
+</resources>
