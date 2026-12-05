@@ -1,0 +1,40 @@
+<resources>
+    <color name="swatch_1">#B71C1C</color>
+    <color name="swatch_2">#D32F2F</color>
+    <color name="swatch_3">#F06292</color>
+    <color name="swatch_4">#6A1B9A</color>
+    <color name="swatch_5">#9575CD</color>
+    <color name="swatch_6">#283593</color>
+    <color name="swatch_7">#1976D2</color>
+    <color name="swatch_8">#4FC3F7</color>
+    <color name="swatch_9">#00695C</color>
+    <color name="swatch_10">#4DB6AC</color>
+    <color name="swatch_11">#2E7D32</color>
+    <color name="swatch_12">#AED581</color>
+    <color name="swatch_13">#FBC02D</color>
+    <color name="swatch_14">#FFCC80</color>
+    <color name="swatch_15">#E65100</color>
+    <color name="swatch_16">#8D6E63</color>
+    <color name="swatch_17">#455A64</color>
+    <color name="swatch_18">#B0BEC5</color>
+    <array name="palette">
+        <item>@color/swatch_1</item>
+        <item>@color/swatch_2</item>
+        <item>@color/swatch_3</item>
+        <item>@color/swatch_4</item>
+        <item>@color/swatch_5</item>
+        <item>@color/swatch_6</item>
+        <item>@color/swatch_7</item>
+        <item>@color/swatch_8</item>
+        <item>@color/swatch_9</item>
+        <item>@color/swatch_10</item>
+        <item>@color/swatch_11</item>
+        <item>@color/swatch_12</item>
+        <item>@color/swatch_13</item>
+        <item>@color/swatch_14</item>
+        <item>@color/swatch_15</item>
+        <item>@color/swatch_16</item>
+        <item>@color/swatch_17</item>
+        <item>@color/swatch_18</item>
+    </array>
+</resources>
