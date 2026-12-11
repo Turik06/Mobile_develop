@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Цветные кружки</string>
+    <string name="game_over">Игра окончена!</string>
+</resources>

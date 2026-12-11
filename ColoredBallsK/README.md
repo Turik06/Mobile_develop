@@ -1,0 +1,1 @@
+<img src="screenshots/start.png" alt="Начало игры" width="245"> <img src="screenshots/progress.png" alt="После первого попадания" width="245"> <img src="screenshots/finish.png" alt="Игра окончена" width="245">
