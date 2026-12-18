@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="24dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:letterSpacing="-0.035"
+            android:text="@string/app_name"
+            android:textColor="@color/text_primary"
+            android:textSize="42sp" />
+
+        <TextView
+            android:id="@+id/instructions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="@string/instructions"
+            android:textColor="@color/text_secondary"
+            android:textSize="16sp" />
+
+        <RadioGroup
+            android:id="@+id/board_mode"
+            android:layout_width="240dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="26dp"
+            android:background="@drawable/mode_track"
+            android:orientation="horizontal"
+            android:padding="4dp">
+
+            <RadioButton
+                android:id="@+id/mode_views"
+                style="@style/BoardMode"
+                android:text="@string/mode_views" />
+
+            <RadioButton
+                android:id="@+id/mode_canvas"
+                style="@style/BoardMode"
+                android:text="@string/mode_canvas" />
+        </RadioGroup>
+
+        <com.example.colortiles.SquareBoardLayout
+            android:id="@+id/board"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/board_tray"
+            android:padding="8dp">
+
+            <com.example.colortiles.TilesCanvasView
+                android:id="@+id/canvas"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:importantForAccessibility="no"
+                android:visibility="gone" />
+
+            <!-- The same tile targets also handle touch and accessibility in Canvas mode. -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <LinearLayout style="@style/TileRow">
+                    <View android:id="@+id/t00" style="@style/Tile" />
+                    <View android:id="@+id/t01" style="@style/Tile" />
+                    <View android:id="@+id/t02" style="@style/Tile" />
+                    <View android:id="@+id/t03" style="@style/Tile" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/TileRow">
+                    <View android:id="@+id/t10" style="@style/Tile" />
+                    <View android:id="@+id/t11" style="@style/Tile" />
+                    <View android:id="@+id/t12" style="@style/Tile" />
+                    <View android:id="@+id/t13" style="@style/Tile" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/TileRow">
+                    <View android:id="@+id/t20" style="@style/Tile" />
+                    <View android:id="@+id/t21" style="@style/Tile" />
+                    <View android:id="@+id/t22" style="@style/Tile" />
+                    <View android:id="@+id/t23" style="@style/Tile" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/TileRow">
+                    <View android:id="@+id/t30" style="@style/Tile" />
+                    <View android:id="@+id/t31" style="@style/Tile" />
+                    <View android:id="@+id/t32" style="@style/Tile" />
+                    <View android:id="@+id/t33" style="@style/Tile" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.example.colortiles.SquareBoardLayout>
+
+        <Button
+            android:id="@+id/restart"
+            android:layout_width="240dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/restart_button"
+            android:fontFamily="sans-serif-medium"
+            android:stateListAnimator="@null"
+            android:text="@string/restart"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+    </LinearLayout>
+</ScrollView>

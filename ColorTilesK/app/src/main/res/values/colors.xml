@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen">#F3F6FB</color>
+    <color name="text_primary">#162C43</color>
+    <color name="text_secondary">#465F78</color>
+    <color name="tile_light">#A6CBF3</color>
+    <color name="tile_dark">#284461</color>
+    <color name="tray">#E0EAF6</color>
+    <color name="border">#C6D7EA</color>
+    <color name="mode_active">#D9E8F9</color>
+    <color name="button_pressed">#3D5D7F</color>
+</resources>

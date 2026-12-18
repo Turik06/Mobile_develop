@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ColorTiles</string>
+    <string name="instructions">Сделайте все плитки одного цвета.</string>
+    <string name="mode_views">Разметка</string>
+    <string name="mode_canvas">Canvas</string>
+    <string name="restart">Новая игра</string>
+    <string name="victory">Победа! Все плитки одного цвета.</string>
+    <string name="light">светлая</string>
+    <string name="dark">тёмная</string>
+    <string name="tile_description">Строка %1$d, столбец %2$d, %3$s плитка</string>
+</resources>
