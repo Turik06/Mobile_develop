@@ -30,6 +30,7 @@ class MainActivity : Activity() {
         )
         tiles.forEachIndexed { row, views ->
             views.forEachIndexed { column, tile ->
+                tile.clipToOutline = true
                 tile.setOnClickListener { playMove(row, column) }
             }
         }

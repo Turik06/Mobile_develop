@@ -4,12 +4,13 @@
     <dimen name="tile_radius">12dp</dimen>
     <dimen name="board_max_size">336dp</dimen>
 
-    <style name="Theme.ColorTiles" parent="android:style/Theme.Material.Light.NoActionBar">
+    <style name="Theme.ColorTiles" parent="Theme.ColorTiles.Base" />
+
+    <style name="Theme.ColorTiles.Base" parent="android:style/Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/screen</item>
         <item name="android:statusBarColor">@color/screen</item>
-        <item name="android:navigationBarColor">@color/screen</item>
+        <item name="android:navigationBarColor">@color/tile_dark</item>
         <item name="android:windowLightStatusBar">true</item>
-        <item name="android:windowLightNavigationBar">true</item>
         <item name="android:colorAccent">@color/tile_dark</item>
     </style>
 
@@ -27,7 +28,6 @@
         <item name="android:layout_margin">@dimen/tile_margin</item>
         <item name="android:background">@drawable/tile</item>
         <item name="android:foreground">?android:attr/selectableItemBackground</item>
-        <item name="android:clipToOutline">true</item>
         <item name="android:focusable">true</item>
     </style>
 
